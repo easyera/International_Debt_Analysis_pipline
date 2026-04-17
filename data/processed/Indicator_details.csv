@@ -1,0 +1,23 @@
+category,series code,indicator name
+Total_Debt_Summary,DT.DOD.DECT.CD,Total_Debt_Stock
+Total_Debt_Summary,DT.DOD.DECT.GN.ZS,Total_Debt_to_GNI_Percent
+Total_Debt_Summary,DT.DOD.DECT.EX.ZS,Total_Debt_to_Exports_Percent
+Total_Debt_Summary,DT.DOD.DECT.PC.CD,Total_Debt_Per_Capita
+Total_Debt_Summary,DT.DOD.DLXF.CD,Total_LongTerm_Debt_Stock
+Total_Debt_Summary,DT.DOD.DSTC.CD,Total_ShortTerm_Debt_Stock
+Public_Sector_Debt,DT.DOD.DPPG.CD,Gov_Total_Debt_Stock
+Public_Sector_Debt,DT.DOD.BLAT.CD,Gov_Bilateral_Debt
+Public_Sector_Debt,DT.DOD.MLAT.CD,Gov_Multilateral_Debt
+Public_Sector_Debt,DT.DOD.PBND.CD,Gov_Bond_Debt
+Public_Sector_Debt,DT.DOD.PCBK.CD,Gov_Commercial_Bank_Debt
+Private_Sector_Debt,DT.DOD.DPNG.CD,Private_NonGuaranteed_Debt_Stock
+Private_Sector_Debt,DT.DOD.PRPG.CD,Private_Guaranteed_by_Gov_Debt
+Private_Sector_Debt,DT.DOD.PRVS.CD,Private_Sector_LongTerm_Debt
+Cash_Flows,DT.DIS.DLXF.CD,New_Loans_Received_LongTerm
+Cash_Flows,DT.AMT.DLXF.CD,Principal_Repaid_LongTerm
+Cash_Flows,DT.INT.DECT.CD,Total_Interest_Paid
+Cash_Flows,DT.INT.DPPG.CD,Interest_Paid_Gov
+Financial_Impact,DT.NFL.DECT.CD,Net_Financial_Flows_Total
+Financial_Impact,DT.NTR.DECT.CD,Net_Transfers_Total
+Financial_Impact,DT.DOD.ALLC.ZS,Concessional_Debt_Percent
+Financial_Impact,DT.DOD.MDRI.CD,Debt_Forgiveness_Grants

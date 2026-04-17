@@ -1,0 +1,118 @@
+country code,income group,region,latest population census,country name
+AFG,Low income,Middle East & North Africa,1979,Afghanistan
+ALB,Upper middle income,Europe & Central Asia,2023,Albania
+DZA,Upper middle income,Middle East & North Africa,2022,Algeria
+AGO,Lower middle income,Sub-Saharan Africa,2014,Angola
+ARG,Upper middle income,Latin America & Caribbean,2022,Argentina
+ARM,Upper middle income,Europe & Central Asia,2011,Armenia
+AZE,Upper middle income,Europe & Central Asia,2019,Azerbaijan
+BGD,Lower middle income,South Asia,2022,Bangladesh
+BLR,Upper middle income,Europe & Central Asia,2019,Belarus
+BLZ,Upper middle income,Latin America & Caribbean,2022,Belize
+BEN,Lower middle income,Sub-Saharan Africa,2023,Benin
+BTN,Lower middle income,South Asia,2017,Bhutan
+BOL,Lower middle income,Latin America & Caribbean,2012,"Bolivia, Plurinational State of"
+BIH,Upper middle income,Europe & Central Asia,2013,Bosnia and Herzegovina
+BWA,Upper middle income,Sub-Saharan Africa,2022,Botswana
+BRA,Upper middle income,Latin America & Caribbean,2022,Brazil
+BFA,Low income,Sub-Saharan Africa,2019,Burkina Faso
+BDI,Low income,Sub-Saharan Africa,2008,Burundi
+CPV,Upper middle income,Sub-Saharan Africa,2021,Cabo Verde
+KHM,Lower middle income,East Asia & Pacific,2019,Cambodia
+CMR,Lower middle income,Sub-Saharan Africa,2005,Cameroon
+CAF,Low income,Sub-Saharan Africa,2003,Central African Republic
+TCD,Low income,Sub-Saharan Africa,2009,Chad
+CHN,Upper middle income,East Asia & Pacific,2020,China
+COL,Upper middle income,Latin America & Caribbean,2018,Colombia
+COM,Lower middle income,Sub-Saharan Africa,2017,Comoros
+COG,Lower middle income,Sub-Saharan Africa,2007,"Congo, Republic of"
+CIV,Lower middle income,Sub-Saharan Africa,2021,Ivory Coast
+DJI,Lower middle income,Middle East & North Africa,2009,Djibouti
+DMA,Upper middle income,Latin America & Caribbean,2022,Dominica
+DOM,Upper middle income,Latin America & Caribbean,2022,Dominican Republic
+ECU,Upper middle income,Latin America & Caribbean,2022,Ecuador
+EGY,Lower middle income,Middle East & North Africa,2017,"Egypt, Arab Republic of"
+SLV,Upper middle income,Latin America & Caribbean,2007,El Salvador
+GNQ,Upper middle income,Sub-Saharan Africa,2015,Equatorial Guinea
+SWZ,Lower middle income,Sub-Saharan Africa,2017,Eswatini
+FJI,Upper middle income,East Asia & Pacific,2017,Fiji
+GAB,Upper middle income,Sub-Saharan Africa,2013,Gabon
+GMB,Low income,Sub-Saharan Africa,2013,"Gambia, The"
+GEO,Upper middle income,Europe & Central Asia,2014,Georgia
+GHA,Lower middle income,Sub-Saharan Africa,2021,Ghana
+GRD,Upper middle income,Latin America & Caribbean,2021,Grenada
+GTM,Upper middle income,Latin America & Caribbean,2018,Guatemala
+GIN,Lower middle income,Sub-Saharan Africa,2014,Guinea
+GNB,Low income,Sub-Saharan Africa,2009,Guinea-Bissau
+GUY,High income,Latin America & Caribbean,2022,Guyana
+HTI,Lower middle income,Latin America & Caribbean,2003,Haiti
+HND,Lower middle income,Latin America & Caribbean,2013,Honduras
+IND,Lower middle income,South Asia,2011,India
+IDN,Upper middle income,East Asia & Pacific,2020,Indonesia
+IRN,Upper middle income,Middle East & North Africa,2016,"Iran, Islamic Republic of"
+IRQ,Upper middle income,Middle East & North Africa,1997,Iraq
+JAM,Upper middle income,Latin America & Caribbean,2022,Jamaica
+JOR,Lower middle income,Middle East & North Africa,2015,Jordan
+KAZ,Upper middle income,Europe & Central Asia,2021,Kazakhstan
+KEN,Lower middle income,Sub-Saharan Africa,2019,Kenya
+XKX,Upper middle income,Europe & Central Asia,2011,Kosovo
+KGZ,Lower middle income,Europe & Central Asia,2022,Kyrgyz Republic
+LAO,Lower middle income,East Asia & Pacific,2015,Lao PDR
+LBN,Lower middle income,Middle East & North Africa,1943,Lebanon
+LSO,Lower middle income,Sub-Saharan Africa,2016,Lesotho
+LBR,Low income,Sub-Saharan Africa,2022,Liberia
+MDG,Low income,Sub-Saharan Africa,2018,Madagascar
+MWI,Low income,Sub-Saharan Africa,2018,Malawi
+MDV,Upper middle income,South Asia,2022,Maldives
+MLI,Low income,Sub-Saharan Africa,2022,Mali
+MRT,Lower middle income,Sub-Saharan Africa,2013,Mauritania
+MUS,Upper middle income,Sub-Saharan Africa,2022,Mauritius
+MEX,Upper middle income,Latin America & Caribbean,2020,Mexico
+MDA,Upper middle income,Europe & Central Asia,2014,Moldova
+MNG,Upper middle income,East Asia & Pacific,2020,Mongolia
+MNE,Upper middle income,Europe & Central Asia,2023,Montenegro
+MAR,Lower middle income,Middle East & North Africa,2014,Morocco
+MOZ,Low income,Sub-Saharan Africa,2017,Mozambique
+MMR,Lower middle income,East Asia & Pacific,2014,Myanmar
+NPL,Lower middle income,South Asia,2021,Nepal
+NIC,Lower middle income,Latin America & Caribbean,2005,Nicaragua
+NER,Low income,Sub-Saharan Africa,2012,Niger
+NGA,Lower middle income,Sub-Saharan Africa,2006,Nigeria
+MKD,Upper middle income,Europe & Central Asia,2021,North Macedonia
+PAK,Lower middle income,Middle East & North Africa,2017,Pakistan
+PNG,Lower middle income,East Asia & Pacific,2011,Papua New Guinea
+PRY,Upper middle income,Latin America & Caribbean,2022,Paraguay
+PER,Upper middle income,Latin America & Caribbean,2017,Peru
+PHL,Lower middle income,East Asia & Pacific,2015,Philippines
+RWA,Low income,Sub-Saharan Africa,2022,Rwanda
+WSM,Upper middle income,East Asia & Pacific,2016,Samoa
+STP,Lower middle income,Sub-Saharan Africa,2012,Sao Tome and Principe
+SEN,Lower middle income,Sub-Saharan Africa,2023,Senegal
+SRB,Upper middle income,Europe & Central Asia,2011,Serbia
+SLE,Low income,Sub-Saharan Africa,2015,Sierra Leone
+SLB,Lower middle income,East Asia & Pacific,2019,Solomon Islands
+SOM,Low income,Sub-Saharan Africa,1987,"Somalia, Fed. Rep."
+ZAF,Upper middle income,Sub-Saharan Africa,2022,South Africa
+LKA,Lower middle income,South Asia,2012,Sri Lanka
+LCA,Upper middle income,Latin America & Caribbean,2022,St. Lucia
+VCT,Upper middle income,Latin America & Caribbean,2023,St. Vincent and the Grenadines
+SDN,Low income,Sub-Saharan Africa,2008,Sudan
+SUR,Upper middle income,Latin America & Caribbean,2012,Suriname
+SYR,Low income,Middle East & North Africa,2004,Syrian Arab Republic
+TJK,Lower middle income,Europe & Central Asia,2020,Tajikistan
+TZA,Lower middle income,Sub-Saharan Africa,2022,Tanzania
+THA,Upper middle income,East Asia & Pacific,2010,Thailand
+TLS,Lower middle income,East Asia & Pacific,2015,Timor-Leste
+TGO,Low income,Sub-Saharan Africa,2022,Togo
+TON,Upper middle income,East Asia & Pacific,2016,Tonga
+TUN,Lower middle income,Middle East & North Africa,2014,Tunisia
+TUR,Upper middle income,Europe & Central Asia,2021,Turkey
+TKM,Upper middle income,Europe & Central Asia,2022,Turkmenistan
+UGA,Low income,Sub-Saharan Africa,2014,Uganda
+UKR,Upper middle income,Europe & Central Asia,2001,Ukraine
+UZB,Lower middle income,Europe & Central Asia,1989,Uzbekistan
+VUT,Lower middle income,East Asia & Pacific,2016,Vanuatu
+VNM,Lower middle income,East Asia & Pacific,2019,Viet Nam
+YEM,Low income,Middle East & North Africa,2004,"Yemen, Republic of"
+ZMB,Lower middle income,Sub-Saharan Africa,2022,Zambia
+ZWE,Lower middle income,Sub-Saharan Africa,2022,Zimbabwe
