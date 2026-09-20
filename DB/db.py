@@ -26,7 +26,7 @@ def get_connection():
     }
 
     if port:
-        connection_args["port"] = int(port)
+        connection_args["port"] = int(port) # type: ignore
 
     return mysql.connector.connect(**connection_args)
 

@@ -37,12 +37,11 @@ st.markdown("<p style='text-align:center; color:gray'>World Bank Debt Data — E
 st.divider()
 
 # ── KPI Cards ─────────────────────────────────
-total = global_debt[0]['total_debt'] if global_debt else 0
+total = global_debt[0]['total_debt'] if global_debt else 0 # type: ignore
 top_country = top_countries[0] if top_countries else {}
 num_countries = len(country_contrib)
 num_years = len(yearly_trend)
 
-print(total)
 
 col1, col2, col3, col4 = st.columns(4)
 with col1:
@@ -133,7 +132,7 @@ st.plotly_chart(fig, use_container_width=True)
 st.divider()
 st.markdown("#### 🔍 Country Drill Down — Yearly Debt Trend")
 
-country_map = {c['country_name']: c['country_code'] for c in countries_list}
+country_map = {c['country_name']: c['country_code'] for c in countries_list} # type: ignore
 selected_country = st.selectbox("Select Country", options=list(country_map.keys()))
 
 if selected_country:

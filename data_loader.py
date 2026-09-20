@@ -55,4 +55,4 @@ def insert_debt_data():
 # run
 # insert_countries()
 # insert_indicators()
-insert_debt_data()
+# insert_debt_data()
